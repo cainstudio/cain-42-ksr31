@@ -1,0 +1,112 @@
+{
+  "schema": "cain42.ksr31.lineage_map.v1",
+  "nodes": [
+    {
+      "id": "KSR-23",
+      "seal": "OMEGA-000001642",
+      "verdict": "PARTIAL/SUPPORTED tracks",
+      "path": "artifacts/ksr23"
+    },
+    {
+      "id": "KSR-24",
+      "seal": "OMEGA-000001647",
+      "verdict": "SEALED_BASELINE",
+      "path": "artifacts/ksr24"
+    },
+    {
+      "id": "KSR-25",
+      "seal": "OMEGA-000001653",
+      "verdict": "7/7 CONFIRMED_DECISION_GRADE",
+      "path": "artifacts/ksr25"
+    },
+    {
+      "id": "KSR-25L",
+      "seal": "OMEGA-000001657",
+      "verdict": "LONG_HORIZON_PERSISTENCE_PARTIAL",
+      "path": "artifacts/ksr25l"
+    },
+    {
+      "id": "KSR-25M",
+      "seal": "OMEGA-000001658",
+      "verdict": "UTILITY_RETENTION_PARTIAL",
+      "path": "artifacts/ksr25m"
+    },
+    {
+      "id": "KSR-28P",
+      "seal": "OMEGA-000001661",
+      "verdict": "PERSISTENT_GOVERNED_MEMORY_RSI_PARTIAL",
+      "path": "artifacts/ksr28"
+    },
+    {
+      "id": "KSR-29I",
+      "seal": null,
+      "verdict": "IN_FLIGHT / NO SEALED RESULT",
+      "path": "artifacts/ksr29i"
+    },
+    {
+      "id": "KSR-30",
+      "seal": null,
+      "verdict": "IN_FLIGHT / NO SEALED RESULT",
+      "path": "artifacts/ksr30"
+    },
+    {
+      "id": "KSR-31-prior",
+      "seal": null,
+      "verdict": "PILOT_ONLY / NO SEALED RESULT",
+      "path": "artifacts/ksr31"
+    }
+  ],
+  "edges": [
+    {
+      "from": "KSR-25",
+      "to": "KSR-25L",
+      "relation": "memory extension",
+      "inherits": "subgoal content",
+      "does_not_inherit": "confirmed meta-improvement"
+    },
+    {
+      "from": "KSR-25",
+      "to": "KSR-25M",
+      "relation": "retention extension",
+      "inherits": "subgoal content",
+      "does_not_inherit": "long-horizon certainty"
+    },
+    {
+      "from": "KSR-25",
+      "to": "KSR-28P",
+      "relation": "governed shared memory + quorum",
+      "inherits": "capacity lesson",
+      "does_not_inherit": "external reproduction"
+    },
+    {
+      "from": "KSR-28P",
+      "to": "KSR-31",
+      "relation": "architecture-evolution study",
+      "inherits": "capacity is binding; verify admissions",
+      "does_not_inherit": "any KSR-28 row or salt"
+    },
+    {
+      "from": "KSR-29I",
+      "to": "KSR-31",
+      "relation": "concurrent, read-only",
+      "inherits": "none",
+      "does_not_inherit": "unsealed result"
+    },
+    {
+      "from": "KSR-30",
+      "to": "KSR-31",
+      "relation": "concurrent, read-only",
+      "inherits": "none",
+      "does_not_inherit": "unsealed result"
+    }
+  ],
+  "claims": {
+    "subgoal_content_gain": "ESTABLISHED (KSR-25, sealed)",
+    "long_horizon_retention": "PARTIAL (KSR-25L/M, sealed)",
+    "persistent_governed_memory_capacity": "SUPPORTED (KSR-28P, sealed)",
+    "quorum_poison_defence_at_5pt": "NOT SUPPORTED (KSR-28P H5 +0.0445 < 0.05)",
+    "repeated_meta_improvement": "NOT ESTABLISHED (no sealed result in the lineage)",
+    "level_e": "NOT ESTABLISHED",
+    "external_reproduction": "0"
+  }
+}

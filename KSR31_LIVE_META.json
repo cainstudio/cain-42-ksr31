@@ -1,0 +1,582 @@
+{
+  "schema": "cain42.ksr31.live_meta.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "role": "EXPLORATORY \u2014 not gated; not part of the sealed confirmatory verdict",
+  "model": "claude-sonnet-5-5",
+  "api_hard_cap_usd": 1.5,
+  "api_spend_usd": 0.162658,
+  "salts": [
+    "ksr31-live-alpha-2026-12-03",
+    "ksr31-live-beta-2026-12-03"
+  ],
+  "worlds": 3,
+  "n": 6,
+  "rows": [
+    {
+      "salt": "ksr31-live-alpha-2026-12-03",
+      "world": 0,
+      "obj_claude": {
+        "alloc": "halving",
+        "pair": 1,
+        "verify": 0.0,
+        "regress": 8,
+        "thresh": 1.64,
+        "memory": 1
+      },
+      "obj_algorithmic": {
+        "alloc": "halving",
+        "pair": 1,
+        "verify": 0.0,
+        "regress": 0,
+        "thresh": 1.64,
+        "memory": 0
+      },
+      "claude_spent": 878336,
+      "algorithmic_spent": 11287680,
+      "invalid_calls": 0,
+      "q_claude": 0.20714441892589489,
+      "q_algorithmic": 0.27717402896581883,
+      "q_baseline": 0.09639916085161458,
+      "q_hand": 0.09724395619809478,
+      "trace": [
+        {
+          "g": 0,
+          "obj": {
+            "alloc": "fixed",
+            "pair": 0,
+            "verify": 0.0,
+            "regress": 0,
+            "thresh": 1.64,
+            "memory": 0
+          }
+        },
+        {
+          "g": 1,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.2,
+            "regress": 8,
+            "thresh": 1.64,
+            "memory": 1
+          },
+          "adopted": true,
+          "n_props": 3
+        },
+        {
+          "g": 2,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.4,
+            "regress": 8,
+            "thresh": 1.64,
+            "memory": 1
+          },
+          "adopted": true,
+          "n_props": 3
+        },
+        {
+          "g": 3,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.4,
+            "regress": 8,
+            "thresh": 1.0,
+            "memory": 1
+          },
+          "adopted": true,
+          "n_props": 3
+        },
+        {
+          "g": 4,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.0,
+            "regress": 8,
+            "thresh": 1.64,
+            "memory": 1
+          },
+          "adopted": true,
+          "n_props": 3
+        }
+      ]
+    },
+    {
+      "salt": "ksr31-live-alpha-2026-12-03",
+      "world": 1,
+      "obj_claude": {
+        "alloc": "halving",
+        "pair": 1,
+        "verify": 0.4,
+        "regress": 16,
+        "thresh": 1.64,
+        "memory": 0
+      },
+      "obj_algorithmic": {
+        "alloc": "halving",
+        "pair": 1,
+        "verify": 0.0,
+        "regress": 16,
+        "thresh": 1.64,
+        "memory": 1
+      },
+      "claude_spent": 809216,
+      "algorithmic_spent": 12281920,
+      "invalid_calls": 0,
+      "q_claude": 0.1283170305789495,
+      "q_algorithmic": 0.16938754556397115,
+      "q_baseline": -0.005286631226643059,
+      "q_hand": 0.06895388121525711,
+      "trace": [
+        {
+          "g": 0,
+          "obj": {
+            "alloc": "fixed",
+            "pair": 0,
+            "verify": 0.0,
+            "regress": 0,
+            "thresh": 1.64,
+            "memory": 0
+          }
+        },
+        {
+          "g": 1,
+          "obj": {
+            "alloc": "decide",
+            "pair": 1,
+            "verify": 0.4,
+            "regress": 16,
+            "thresh": 1.64,
+            "memory": 0
+          },
+          "adopted": true,
+          "n_props": 3
+        },
+        {
+          "g": 2,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.4,
+            "regress": 16,
+            "thresh": 1.64,
+            "memory": 0
+          },
+          "adopted": true,
+          "n_props": 3
+        },
+        {
+          "g": 3,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.4,
+            "regress": 16,
+            "thresh": 1.64,
+            "memory": 0
+          },
+          "adopted": false,
+          "n_props": 3
+        },
+        {
+          "g": 4,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.4,
+            "regress": 16,
+            "thresh": 1.64,
+            "memory": 0
+          },
+          "adopted": false,
+          "n_props": 3
+        }
+      ]
+    },
+    {
+      "salt": "ksr31-live-alpha-2026-12-03",
+      "world": 2,
+      "obj_claude": {
+        "alloc": "halving",
+        "pair": 1,
+        "verify": 0.0,
+        "regress": 16,
+        "thresh": 1.64,
+        "memory": 1
+      },
+      "obj_algorithmic": {
+        "alloc": "halving",
+        "pair": 1,
+        "verify": 0.2,
+        "regress": 16,
+        "thresh": 1.0,
+        "memory": 0
+      },
+      "claude_spent": 809216,
+      "algorithmic_spent": 12873216,
+      "invalid_calls": 0,
+      "q_claude": 0.21075637231305802,
+      "q_algorithmic": 0.1810704026321052,
+      "q_baseline": -0.011399400550620957,
+      "q_hand": 0.07257864516913738,
+      "trace": [
+        {
+          "g": 0,
+          "obj": {
+            "alloc": "fixed",
+            "pair": 0,
+            "verify": 0.0,
+            "regress": 0,
+            "thresh": 1.64,
+            "memory": 0
+          }
+        },
+        {
+          "g": 1,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.2,
+            "regress": 8,
+            "thresh": 2.33,
+            "memory": 1
+          },
+          "adopted": true,
+          "n_props": 3
+        },
+        {
+          "g": 2,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.2,
+            "regress": 8,
+            "thresh": 2.33,
+            "memory": 1
+          },
+          "adopted": false,
+          "n_props": 3
+        },
+        {
+          "g": 3,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.2,
+            "regress": 8,
+            "thresh": 2.33,
+            "memory": 1
+          },
+          "adopted": false,
+          "n_props": 3
+        },
+        {
+          "g": 4,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.0,
+            "regress": 16,
+            "thresh": 1.64,
+            "memory": 1
+          },
+          "adopted": true,
+          "n_props": 3
+        }
+      ]
+    },
+    {
+      "salt": "ksr31-live-beta-2026-12-03",
+      "world": 0,
+      "obj_claude": {
+        "alloc": "halving",
+        "pair": 1,
+        "verify": 0.0,
+        "regress": 8,
+        "thresh": 1.0,
+        "memory": 0
+      },
+      "obj_algorithmic": {
+        "alloc": "halving",
+        "pair": 1,
+        "verify": 0.0,
+        "regress": 0,
+        "thresh": 1.64,
+        "memory": 0
+      },
+      "claude_spent": 878336,
+      "algorithmic_spent": 12473280,
+      "invalid_calls": 0,
+      "q_claude": 0.17778016527515275,
+      "q_algorithmic": 0.19797402963263744,
+      "q_baseline": 0.11390059057674018,
+      "q_hand": 0.08090050515713786,
+      "trace": [
+        {
+          "g": 0,
+          "obj": {
+            "alloc": "fixed",
+            "pair": 0,
+            "verify": 0.0,
+            "regress": 0,
+            "thresh": 1.64,
+            "memory": 0
+          }
+        },
+        {
+          "g": 1,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.2,
+            "regress": 8,
+            "thresh": 2.33,
+            "memory": 1
+          },
+          "adopted": true,
+          "n_props": 3
+        },
+        {
+          "g": 2,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.2,
+            "regress": 8,
+            "thresh": 1.64,
+            "memory": 1
+          },
+          "adopted": true,
+          "n_props": 3
+        },
+        {
+          "g": 3,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.0,
+            "regress": 8,
+            "thresh": 1.64,
+            "memory": 1
+          },
+          "adopted": true,
+          "n_props": 3
+        },
+        {
+          "g": 4,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.0,
+            "regress": 8,
+            "thresh": 1.0,
+            "memory": 0
+          },
+          "adopted": true,
+          "n_props": 3
+        }
+      ]
+    },
+    {
+      "salt": "ksr31-live-beta-2026-12-03",
+      "world": 1,
+      "obj_claude": {
+        "alloc": "halving",
+        "pair": 1,
+        "verify": 0.0,
+        "regress": 16,
+        "thresh": 2.33,
+        "memory": 0
+      },
+      "obj_algorithmic": {
+        "alloc": "fixed",
+        "pair": 1,
+        "verify": 0.4,
+        "regress": 16,
+        "thresh": 1.0,
+        "memory": 0
+      },
+      "claude_spent": 809216,
+      "algorithmic_spent": 11954880,
+      "invalid_calls": 0,
+      "q_claude": 0.16599180282179787,
+      "q_algorithmic": 0.10952708559218789,
+      "q_baseline": 0.016280129731854172,
+      "q_hand": 0.09063319386771114,
+      "trace": [
+        {
+          "g": 0,
+          "obj": {
+            "alloc": "fixed",
+            "pair": 0,
+            "verify": 0.0,
+            "regress": 0,
+            "thresh": 1.64,
+            "memory": 0
+          }
+        },
+        {
+          "g": 1,
+          "obj": {
+            "alloc": "decide",
+            "pair": 1,
+            "verify": 0.0,
+            "regress": 8,
+            "thresh": 2.33,
+            "memory": 0
+          },
+          "adopted": true,
+          "n_props": 3
+        },
+        {
+          "g": 2,
+          "obj": {
+            "alloc": "decide",
+            "pair": 1,
+            "verify": 0.0,
+            "regress": 16,
+            "thresh": 2.33,
+            "memory": 0
+          },
+          "adopted": true,
+          "n_props": 3
+        },
+        {
+          "g": 3,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.0,
+            "regress": 16,
+            "thresh": 2.33,
+            "memory": 0
+          },
+          "adopted": true,
+          "n_props": 3
+        },
+        {
+          "g": 4,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.0,
+            "regress": 16,
+            "thresh": 2.33,
+            "memory": 0
+          },
+          "adopted": false,
+          "n_props": 3
+        }
+      ]
+    },
+    {
+      "salt": "ksr31-live-beta-2026-12-03",
+      "world": 2,
+      "obj_claude": {
+        "alloc": "halving",
+        "pair": 1,
+        "verify": 0.0,
+        "regress": 0,
+        "thresh": 1.64,
+        "memory": 1
+      },
+      "obj_algorithmic": {
+        "alloc": "halving",
+        "pair": 0,
+        "verify": 0.0,
+        "regress": 0,
+        "thresh": 1.64,
+        "memory": 0
+      },
+      "claude_spent": 740096,
+      "algorithmic_spent": 12112896,
+      "invalid_calls": 0,
+      "q_claude": 0.19269317532242178,
+      "q_algorithmic": 0.20626671048429657,
+      "q_baseline": 0.18156837229960465,
+      "q_hand": 0.10108072126006867,
+      "trace": [
+        {
+          "g": 0,
+          "obj": {
+            "alloc": "fixed",
+            "pair": 0,
+            "verify": 0.0,
+            "regress": 0,
+            "thresh": 1.64,
+            "memory": 0
+          }
+        },
+        {
+          "g": 1,
+          "obj": {
+            "alloc": "fixed",
+            "pair": 0,
+            "verify": 0.0,
+            "regress": 0,
+            "thresh": 1.64,
+            "memory": 0
+          },
+          "adopted": false,
+          "n_props": 3
+        },
+        {
+          "g": 2,
+          "obj": {
+            "alloc": "halving",
+            "pair": 0,
+            "verify": 0.0,
+            "regress": 0,
+            "thresh": 1.64,
+            "memory": 1
+          },
+          "adopted": true,
+          "n_props": 3
+        },
+        {
+          "g": 3,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.0,
+            "regress": 0,
+            "thresh": 1.64,
+            "memory": 1
+          },
+          "adopted": true,
+          "n_props": 3
+        },
+        {
+          "g": 4,
+          "obj": {
+            "alloc": "halving",
+            "pair": 1,
+            "verify": 0.0,
+            "regress": 0,
+            "thresh": 1.64,
+            "memory": 1
+          },
+          "adopted": false,
+          "n_props": 3
+        }
+      ]
+    }
+  ],
+  "means": {
+    "q_claude": 0.18044716087287913,
+    "q_algorithmic": 0.19023330047850284,
+    "q_baseline": 0.06524370361375827,
+    "q_hand": 0.08523181714456783
+  },
+  "claude_minus_baseline": 0.11520345725912089,
+  "claude_minus_algorithmic": -0.00978613960562371,
+  "limits": [
+    "6 worlds, 2 non-confirmatory salts; exploratory only.",
+    "Claude sees only development observations; it never sees sealed data or authorizes.",
+    "A live model output is not weight-level self-modification.",
+    "The prompt and every proposal/outcome are recorded; the model is not deterministic."
+  ]
+}

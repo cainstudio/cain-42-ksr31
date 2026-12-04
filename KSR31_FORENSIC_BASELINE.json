@@ -1,0 +1,107 @@
+{
+  "schema": "cain42.ksr31.forensic_baseline.v1",
+  "generated_at": "2026-12-03T13:16:50Z",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "studies": [
+    {
+      "id": "KSR-23",
+      "title": "Trinity-verified RSI",
+      "path": "artifacts/ksr23",
+      "seal": "OMEGA-000001642",
+      "verdict": "PARTIAL/SUPPORTED tracks",
+      "finding": "Live Claude campaign + Trinity verification; 18/18 Track 1 supported.",
+      "relevance": "Shows model-assisted loops can be verified, but does not demonstrate repeated meta-improvement."
+    },
+    {
+      "id": "KSR-24",
+      "title": "Unbounded-synthesis RSI",
+      "path": "artifacts/ksr24",
+      "seal": "OMEGA-000001647",
+      "verdict": "SEALED_BASELINE",
+      "finding": "Sealed unbounded-synthesis baseline.",
+      "relevance": "A capability baseline, not an RSI-compounding result."
+    },
+    {
+      "id": "KSR-25",
+      "title": "Latent-subgoal RSI",
+      "path": "artifacts/ksr25",
+      "seal": "OMEGA-000001653",
+      "verdict": "7/7 CONFIRMED_DECISION_GRADE",
+      "finding": "Primary 0.2001 -> 0.3956 (SG); depth-3 0.0969 -> 0.3357; transfer 0.1924 -> 0.3274; SG beats a 2x no-subgoal control on depth-3 by +0.1641 (CI +0.1300..+0.1981).",
+      "relevance": "The strongest validated capability gain in the lineage. It is a subgoal *content* gain, not proof that the loop improves itself."
+    },
+    {
+      "id": "KSR-25L",
+      "title": "Long-horizon memory RSI",
+      "path": "artifacts/ksr25l",
+      "seal": "OMEGA-000001657",
+      "verdict": "LONG_HORIZON_PERSISTENCE_PARTIAL",
+      "finding": "Long-horizon persistence is PARTIAL at 64 worlds/salt, 6 generations.",
+      "relevance": "Memory helps some horizons but does not establish compounding."
+    },
+    {
+      "id": "KSR-25M",
+      "title": "Long-horizon utility retention",
+      "path": "artifacts/ksr25m",
+      "seal": "OMEGA-000001658",
+      "verdict": "UTILITY_RETENTION_PARTIAL",
+      "finding": "Utility retention is PARTIAL at 64 worlds/salt, 6 generations.",
+      "relevance": "Retention is not solved; this is a KSR-31 target."
+    },
+    {
+      "id": "KSR-28P",
+      "title": "Persistent governed-memory RSI",
+      "path": "artifacts/ksr28",
+      "seal": "OMEGA-000001661",
+      "verdict": "PERSISTENT_GOVERNED_MEMORY_RSI_PARTIAL",
+      "finding": "76 paired worlds; cumulative depth-3 0.0634 (amnesia) -> 0.1202 (32-item) -> 0.3998 (64-item); the safe quorum's poison defence is +0.0445, below the 0.05 SESOI (H5 UNDERPOWERED).",
+      "relevance": "Capacity, not the search rule, was binding. A direct warning for KSR-31's loop-architecture search."
+    },
+    {
+      "id": "KSR-29I",
+      "title": "In-flight RSI study",
+      "path": "artifacts/ksr29i",
+      "seal": null,
+      "verdict": "IN_FLIGHT / NO SEALED RESULT",
+      "finding": "Freeze + preregistration + pilot exist; confirmatory run was active at KSR-31 freeze.",
+      "relevance": "Read-only; not used as evidence."
+    },
+    {
+      "id": "KSR-30",
+      "title": "Feedback revision vs best-of-N",
+      "path": "artifacts/ksr30",
+      "seal": null,
+      "verdict": "IN_FLIGHT / NO SEALED RESULT",
+      "finding": "Freeze, generation log, 9 live model calls and revision/best-of-N programs exist; no final sealed report.",
+      "relevance": "Read-only; not used as evidence."
+    },
+    {
+      "id": "KSR-31-prior",
+      "title": "KSR-31 prior partial session",
+      "path": "artifacts/ksr31",
+      "seal": null,
+      "verdict": "PILOT_ONLY / NO SEALED RESULT",
+      "finding": "Design pilot on 2 non-sealed salts x 4 worlds: FULL-FROZEN +0.1056, FULL-NONREC +0.0064, COMPOSED-BEST_OF_4 -0.0048.",
+      "relevance": "Design screen; the confirmatory study is this record."
+    }
+  ],
+  "squares": {
+    "total": 15,
+    "verified": 13,
+    "verified_unsealed": 1,
+    "stale_count": 1,
+    "issues": [
+      "SQ07 points at an unsealed historical E93 bundle",
+      "SQ15 displays a stale study count (registry 555/112 vs snapshot 482/102)"
+    ],
+    "external_reproductions": 0
+  },
+  "reconciliation": [
+    "KSR-25's gain is a subgoal-content gain measured against a no-subgoal 2x control; it is not a meta-improvement result.",
+    "KSR-25L and KSR-25M are PARTIAL and must not be merged into KSR-25's confirmed result.",
+    "KSR-28P's capacity result and quorum result are separate: capacity compounded, the poison defence missed its SESOI.",
+    "KSR-29I and KSR-30 had no sealed result at this freeze and are read-only.",
+    "The prior KSR-31 pilot is a design screen on spent salts; it is not confirmatory.",
+    "No result in the lineage counts as an external reproduction (0 attestations)."
+  ]
+}
